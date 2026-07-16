@@ -1,0 +1,32 @@
+{
+  "id": "routerbase",
+  "version": "0.1.0",
+  "name": "RouterBase",
+  "description": "Configure RouterBase as an OpenAI-compatible API gateway in a dev container.",
+  "documentationURL": "https://github.com/RouterBase/devcontainer-feature-routerbase/tree/main/src/routerbase",
+  "licenseURL": "https://github.com/RouterBase/devcontainer-feature-routerbase/blob/main/LICENSE",
+  "keywords": [
+    "routerbase",
+    "openai",
+    "ai",
+    "llm",
+    "api-gateway"
+  ],
+  "options": {
+    "baseUrl": {
+      "type": "string",
+      "default": "https://routerbase.com/v1",
+      "description": "OpenAI-compatible RouterBase base URL."
+    },
+    "model": {
+      "type": "string",
+      "default": "google/gemini-2.5-flash",
+      "description": "Default RouterBase model identifier."
+    },
+    "openaiCompatible": {
+      "type": "boolean",
+      "default": true,
+      "description": "Also export OPENAI_BASE_URL from the RouterBase base URL."
+    }
+  }
+}
