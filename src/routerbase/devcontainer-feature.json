@@ -1,6 +1,6 @@
 {
   "id": "routerbase",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "name": "RouterBase",
   "description": "Configure RouterBase as an OpenAI-compatible API gateway in a dev container.",
   "documentationURL": "https://github.com/RouterBase/devcontainer-feature-routerbase/tree/main/src/routerbase",

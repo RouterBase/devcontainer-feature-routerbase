@@ -9,7 +9,7 @@ This Dev Container Feature adds RouterBase/OpenAI-compatible environment default
 ```jsonc
 {
   "features": {
-    "ghcr.io/routerbase/features/routerbase:0.1.0": {
+    "ghcr.io/routerbase/devcontainer-feature-routerbase/routerbase:0.1.1": {
       "model": "google/gemini-2.5-flash"
     }
   },
